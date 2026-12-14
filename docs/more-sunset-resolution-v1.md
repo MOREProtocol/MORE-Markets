@@ -4,17 +4,17 @@ Adopted by Safe 0x02362e5221b1d6045781975e5e9b3a9507a46447 on Flow EVM (chain ID
 
 ## 1\. Purpose
 
-The 5/9 multisig keeps MORE Markets frozen permanently, treats parameters executed in the transaction that carries the SHA-256 hash of this final  as final, and renounces every admin key on 28 February 2027: the day the largest liquidity provider’s commitment to run liquidations and hold the ankrFLOW DEX band ends. The criterion behind every choice is the option that discharges the multisig of its obligations.
+The 5/9 multisig keeps MORE Markets frozen permanently, treats parameters executed in the transaction that carries the SHA-256 hash of this file as final, and renounces every admin key on 28 February 2027: the day the largest liquidity provider’s commitment to run liquidations and hold the ankrFLOW DEX band ends. The criterion behind every choice is the option that discharges the multisig of its obligations.
 
 The annex is the notice to users that the multisig approves for publication.
 
 ## 2\. State at adoption
 
-Facts below verified on-chain at Flow EVM block 87225309.
+Facts below verified on-chain at Flow EVM block 88313897\.
 
 All nine reserves are frozen and unpaused since one transaction on 20 Nov 2026, 19:00 UTC (0x6812564bcbfc6e63eda9abdb7d56e53bf0cf9d23956c171efe545295b0f15892). That transaction froze and unpaused all nine reserves, restored the WFLOW rate strategy from 0x41eaC768c89d03f3E87880261d3a8EE01048C695 to 0x255599fDea195B4fD01E74326DB293F85a028e13 (the pre-16 Nov model), and cut the reserve liquidation bonus on WFLOW from 105% to 100.01% and on ankrFLOW from 106% to 100.01%. LTV and liquidation thresholds were left unchanged.
 
-Upon the same transaction that executed this resolution, the reserve liquidation bonus on WFLOW and ankrFLOW was set to 101%, the same as e-mode category 1, with LTV and liquidation thresholds unchanged.
+The transaction immediately prior to the one that attested this resolution (0xc391ec48f92ab42990e33e05e19ecee381b3058f995d5a2b0a19f9a0f529f195) updated the reserve liquidation bonus on WFLOW and ankrFLOW to 101%, the same as e-mode category 1, with LTV and liquidation thresholds unchanged.
 
 The code is unmodified Aave v3.0.2 (PoolConfigurator revision 1, solc 0.8.10).
 
